@@ -12,6 +12,6 @@
 * Alex Kernan
 
 > **BACKLOG:**<br>
->
 
-> **USER STORIES**<br> https://cs6232-group.atlassian.net/l/c/PDtDx22S<br>> PDF DOWNLOAD: ___goes here__ 
+
+> **USER STORIES**<br> https://cs6232-group.atlassian.net/l/c/PDtDx22S<br> PDF DOWNLOAD: ___goes here__ 
