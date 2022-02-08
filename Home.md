@@ -18,4 +18,7 @@
 
 >**USER STORIES**:<br>--> https://cs6232-group.atlassian.net/l/c/PDtDx22S<br>--> PDF DOWNLOAD: ___goes here__ 
 
->**EERD**:<br>--> WWW.sOMElINK.ABC <br>--> PDF DOWNLOAD: ___goes here__ 
+
+>**GUI MOCKUPS**:<br>--> www.SomeLink.ABC <br>--> PDF DOWNLOAD: ___goes here__ 
+
+>**EERD**:<br>--> WWW.SomeLink.ABC <br>--> PDF DOWNLOAD: ___goes here__ 
