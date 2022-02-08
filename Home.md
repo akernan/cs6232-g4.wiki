@@ -11,11 +11,9 @@
 * Blair Pettison
 * Alex Kernan
 
->> **BACKLOG:**
+> **BACKLOG:**
 >> 
 
-
->> **USER STORIES**
-
+> **USER STORIES**
 >> https://cs6232-group.atlassian.net/l/c/PDtDx22S
 >> PDF DOWNLOAD: ___goes here__ 
