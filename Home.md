@@ -16,7 +16,7 @@
 >**BACKLOG:**<br>
 
 
->**USER STORIES**:<br>--> https://cs6232-group.atlassian.net/l/c/PDtDx22S<br>--> PDF DOWNLOAD: ___goes here__ 
+>**USER STORIES**:<br>--> https://cs6232-group.atlassian.net/l/c/PDtDx22S<br>--> PDF DOWNLOAD ON CONFLUENCE VIA LINK PROVIDED
 
 
 >**GUI MOCKUPS**:<br>--> https://cs6232-group.atlassian.net/l/c/9qL1NxTj <br>--> PDF DOWNLOAD: ___goes here__ 
